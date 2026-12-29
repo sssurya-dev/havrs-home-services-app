@@ -1,0 +1,254 @@
+[
+  {
+    "text": "Kitchen sink tap is dripping and water is leaking underneath the basin",
+    "service": "plumber"
+  },
+  {
+    "text": "Bathroom pipe burst and water is flooding the floor",
+    "service": "plumber"
+  },
+  {
+    "text": "Toilet is blocked and will not flush properly",
+    "service": "plumber"
+  },
+  {
+    "text": "There is a leak from the water tank on the terrace",
+    "service": "plumber"
+  },
+  {
+    "text": "Shower has very low water pressure and the mixer is faulty",
+    "service": "plumber"
+  },
+  {
+    "text": "Drain in the kitchen is clogged and smells bad",
+    "service": "plumber"
+  },
+  {
+    "text": "Water heater is leaking from the pipe connection",
+    "service": "plumber"
+  },
+  {
+    "text": "Need to install a new wash basin and connect the water line",
+    "service": "plumber"
+  },
+  {
+    "text": "The flush tank keeps running and wastes water",
+    "service": "plumber"
+  },
+  {
+    "text": "Outdoor tap is broken and cannot be turned off",
+    "service": "plumber"
+  },
+  {
+    "text": "Water is dripping from the kitchen ceiling and wall",
+    "service": "plumber"
+  },
+  {
+    "text": "Need help fixing a leaking bathroom faucet",
+    "service": "plumber"
+  },
+  {
+    "text": "Bedroom light is flickering even after changing the bulb",
+    "service": "electrician"
+  },
+  {
+    "text": "Power socket is not working in the living room",
+    "service": "electrician"
+  },
+  {
+    "text": "Ceiling fan is making noise and does not rotate",
+    "service": "electrician"
+  },
+  {
+    "text": "Circuit breaker trips whenever I switch on the microwave",
+    "service": "electrician"
+  },
+  {
+    "text": "Need an electrician to install a new ceiling light",
+    "service": "electrician"
+  },
+  {
+    "text": "Doorbell has stopped ringing",
+    "service": "electrician"
+  },
+  {
+    "text": "There are sparks coming from a wall outlet",
+    "service": "electrician"
+  },
+  {
+    "text": "The inverter is not supplying power during an outage",
+    "service": "electrician"
+  },
+  {
+    "text": "Switchboard is loose and one switch does not work",
+    "service": "electrician"
+  },
+  {
+    "text": "Need wiring checked in the kitchen",
+    "service": "electrician"
+  },
+  {
+    "text": "Exhaust fan in the bathroom is not running",
+    "service": "electrician"
+  },
+  {
+    "text": "The main electrical panel makes a buzzing sound",
+    "service": "electrician"
+  },
+  {
+    "text": "Wardrobe door hinge has come off and needs repair",
+    "service": "carpenter"
+  },
+  {
+    "text": "Wooden dining chair is broken and needs fixing",
+    "service": "carpenter"
+  },
+  {
+    "text": "Need a carpenter to make shelves for the study room",
+    "service": "carpenter"
+  },
+  {
+    "text": "Kitchen cabinet drawer is stuck and its track is damaged",
+    "service": "carpenter"
+  },
+  {
+    "text": "Main wooden door is scraping the floor and will not close",
+    "service": "carpenter"
+  },
+  {
+    "text": "Bed frame is loose and creaking",
+    "service": "carpenter"
+  },
+  {
+    "text": "Need a custom wooden TV unit installed",
+    "service": "carpenter"
+  },
+  {
+    "text": "Window frame made of wood is damaged",
+    "service": "carpenter"
+  },
+  {
+    "text": "The cupboard handle and hinges need replacement",
+    "service": "carpenter"
+  },
+  {
+    "text": "A wooden table leg has become wobbly",
+    "service": "carpenter"
+  },
+  {
+    "text": "Need help assembling a study desk",
+    "service": "carpenter"
+  },
+  {
+    "text": "Sliding wardrobe door is off its rail",
+    "service": "carpenter"
+  },
+  {
+    "text": "Apartment needs a deep cleaning after renovation",
+    "service": "cleaner"
+  },
+  {
+    "text": "Bathroom tiles and shower area need professional cleaning",
+    "service": "cleaner"
+  },
+  {
+    "text": "Need someone to clean the kitchen and remove grease",
+    "service": "cleaner"
+  },
+  {
+    "text": "Sofa and carpet have stains and need cleaning",
+    "service": "cleaner"
+  },
+  {
+    "text": "Book a full house cleaning for the weekend",
+    "service": "cleaner"
+  },
+  {
+    "text": "Balcony is dusty and needs washing",
+    "service": "cleaner"
+  },
+  {
+    "text": "Need cleaning help before moving into a new flat",
+    "service": "cleaner"
+  },
+  {
+    "text": "Windows and glass doors are dirty and need cleaning",
+    "service": "cleaner"
+  },
+  {
+    "text": "Ceiling fans and light fixtures have accumulated dust",
+    "service": "cleaner"
+  },
+  {
+    "text": "Need a cleaner for regular floor mopping and dusting",
+    "service": "cleaner"
+  },
+  {
+    "text": "Kitchen chimney filters are greasy and need cleaning",
+    "service": "cleaner"
+  },
+  {
+    "text": "Post-construction dust needs to be removed from the house",
+    "service": "cleaner"
+  },
+  {
+    "text": "Living room walls need a fresh coat of paint",
+    "service": "painter"
+  },
+  {
+    "text": "Paint is peeling off the bedroom wall",
+    "service": "painter"
+  },
+  {
+    "text": "Need a painter to repaint the entire apartment",
+    "service": "painter"
+  },
+  {
+    "text": "There are damp patches and paint bubbles on the wall",
+    "service": "painter"
+  },
+  {
+    "text": "Want to paint the front gate and balcony railing",
+    "service": "painter"
+  },
+  {
+    "text": "Ceiling needs repainting after a water stain was fixed",
+    "service": "painter"
+  },
+  {
+    "text": "Need help choosing colours and painting a kids room",
+    "service": "painter"
+  },
+  {
+    "text": "Exterior house paint is fading and flaking",
+    "service": "painter"
+  },
+  {
+    "text": "Wall putty and painting work is required in two rooms",
+    "service": "painter"
+  },
+  {
+    "text": "Wooden window frames need sanding and fresh paint",
+    "service": "painter"
+  },
+  {
+    "text": "Need a painter for touch ups around the house",
+    "service": "painter"
+  },
+  {
+    "text": "Paint marks and stains need to be covered on the hallway wall",
+    "service": "painter"
+  },
+  {
+    "text": "Doorbell does not ring when somebody presses the button",
+    "service": "electrician"
+  },
+  {
+    "text": "Electric door bell stopped working and needs repair",
+    "service": "electrician"
+  },
+  {
+    "text": "The bell outside my front door has no sound",
+    "service": "electrician"
+  }
+]

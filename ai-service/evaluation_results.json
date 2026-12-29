@@ -1,0 +1,458 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "sample_count": 50,
+  "correct_matches": 50,
+  "accuracy_percent": 100.0,
+  "results": [
+    {
+      "id": 1,
+      "problem": "The kitchen tap keeps dripping even when it is closed",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "medium",
+      "confidence": 0.339,
+      "correct": true
+    },
+    {
+      "id": 2,
+      "problem": "Water is coming out from below the bathroom wash basin",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "low",
+      "confidence": 0.352,
+      "correct": true
+    },
+    {
+      "id": 3,
+      "problem": "Our toilet is blocked and the flush is not clearing it",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "medium",
+      "confidence": 0.347,
+      "correct": true
+    },
+    {
+      "id": 4,
+      "problem": "A pipe near the overhead tank is leaking",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "medium",
+      "confidence": 0.377,
+      "correct": true
+    },
+    {
+      "id": 5,
+      "problem": "The shower has almost no water pressure",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "medium",
+      "confidence": 0.352,
+      "correct": true
+    },
+    {
+      "id": 6,
+      "problem": "Kitchen sink drain is clogged",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "medium",
+      "confidence": 0.301,
+      "correct": true
+    },
+    {
+      "id": 7,
+      "problem": "Water heater connection is dripping",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "medium",
+      "confidence": 0.39,
+      "correct": true
+    },
+    {
+      "id": 8,
+      "problem": "Please install a wash basin with proper pipe connection",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "low",
+      "confidence": 0.337,
+      "correct": true
+    },
+    {
+      "id": 9,
+      "problem": "Toilet cistern keeps filling and water keeps running",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "low",
+      "confidence": 0.343,
+      "correct": true
+    },
+    {
+      "id": 10,
+      "problem": "The garden tap is broken and leaking continuously",
+      "expected_service": "plumber",
+      "predicted_service": "plumber",
+      "urgency": "medium",
+      "confidence": 0.354,
+      "correct": true
+    },
+    {
+      "id": 11,
+      "problem": "A bedroom bulb flickers although the bulb is new",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "medium",
+      "confidence": 0.269,
+      "correct": true
+    },
+    {
+      "id": 12,
+      "problem": "The wall power outlet has stopped working",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "medium",
+      "confidence": 0.361,
+      "correct": true
+    },
+    {
+      "id": 13,
+      "problem": "Ceiling fan hums but its blades do not turn",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "low",
+      "confidence": 0.306,
+      "correct": true
+    },
+    {
+      "id": 14,
+      "problem": "The breaker switches off when I use the oven",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "low",
+      "confidence": 0.258,
+      "correct": true
+    },
+    {
+      "id": 15,
+      "problem": "Install a ceiling lamp in the dining area",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "low",
+      "confidence": 0.23,
+      "correct": true
+    },
+    {
+      "id": 16,
+      "problem": "Door bell button works but there is no sound",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "low",
+      "confidence": 0.341,
+      "correct": true
+    },
+    {
+      "id": 17,
+      "problem": "Sparks are visible near the plug point",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "high",
+      "confidence": 0.267,
+      "correct": true
+    },
+    {
+      "id": 18,
+      "problem": "Inverter backup is not working",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "medium",
+      "confidence": 0.305,
+      "correct": true
+    },
+    {
+      "id": 19,
+      "problem": "One of the switchboard buttons is loose",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "low",
+      "confidence": 0.263,
+      "correct": true
+    },
+    {
+      "id": 20,
+      "problem": "Please inspect the electrical wiring in my kitchen",
+      "expected_service": "electrician",
+      "predicted_service": "electrician",
+      "urgency": "low",
+      "confidence": 0.269,
+      "correct": true
+    },
+    {
+      "id": 21,
+      "problem": "The wardrobe shutter hinge has broken",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "medium",
+      "confidence": 0.301,
+      "correct": true
+    },
+    {
+      "id": 22,
+      "problem": "A dining chair has a cracked wooden leg",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "low",
+      "confidence": 0.356,
+      "correct": true
+    },
+    {
+      "id": 23,
+      "problem": "Build two wooden shelves in my home office",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "low",
+      "confidence": 0.331,
+      "correct": true
+    },
+    {
+      "id": 24,
+      "problem": "Kitchen drawer slides are stuck",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "low",
+      "confidence": 0.251,
+      "correct": true
+    },
+    {
+      "id": 25,
+      "problem": "The front door scrapes the floor when opening",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "low",
+      "confidence": 0.277,
+      "correct": true
+    },
+    {
+      "id": 26,
+      "problem": "The bed is wobbling because its wooden frame is loose",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "low",
+      "confidence": 0.393,
+      "correct": true
+    },
+    {
+      "id": 27,
+      "problem": "Make and fit a wooden television cabinet",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "low",
+      "confidence": 0.334,
+      "correct": true
+    },
+    {
+      "id": 28,
+      "problem": "Wood around the window has been damaged",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "medium",
+      "confidence": 0.316,
+      "correct": true
+    },
+    {
+      "id": 29,
+      "problem": "Replace the cabinet hinges and handles",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "low",
+      "confidence": 0.272,
+      "correct": true
+    },
+    {
+      "id": 30,
+      "problem": "Assemble a new wooden study table",
+      "expected_service": "carpenter",
+      "predicted_service": "carpenter",
+      "urgency": "low",
+      "confidence": 0.338,
+      "correct": true
+    },
+    {
+      "id": 31,
+      "problem": "I need deep cleaning after home renovation work",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.357,
+      "correct": true
+    },
+    {
+      "id": 32,
+      "problem": "Please scrub and clean the bathroom shower area",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.27,
+      "correct": true
+    },
+    {
+      "id": 33,
+      "problem": "Grease has built up on the kitchen surfaces",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.248,
+      "correct": true
+    },
+    {
+      "id": 34,
+      "problem": "Our sofa and carpet need stain removal",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.274,
+      "correct": true
+    },
+    {
+      "id": 35,
+      "problem": "Arrange a complete house cleaning service",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.392,
+      "correct": true
+    },
+    {
+      "id": 36,
+      "problem": "Please wash and clean the dusty balcony",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.263,
+      "correct": true
+    },
+    {
+      "id": 37,
+      "problem": "We need the flat cleaned before shifting in",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.262,
+      "correct": true
+    },
+    {
+      "id": 38,
+      "problem": "Clean the dirty glass windows and doors",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.295,
+      "correct": true
+    },
+    {
+      "id": 39,
+      "problem": "Dust has collected on ceiling fans and lights",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.287,
+      "correct": true
+    },
+    {
+      "id": 40,
+      "problem": "Need someone for mopping and dusting every week",
+      "expected_service": "cleaner",
+      "predicted_service": "cleaner",
+      "urgency": "low",
+      "confidence": 0.292,
+      "correct": true
+    },
+    {
+      "id": 41,
+      "problem": "The living room needs new wall paint",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.342,
+      "correct": true
+    },
+    {
+      "id": 42,
+      "problem": "Bedroom paint is flaking and coming away",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.322,
+      "correct": true
+    },
+    {
+      "id": 43,
+      "problem": "Repaint all the walls in my flat",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.237,
+      "correct": true
+    },
+    {
+      "id": 44,
+      "problem": "There are damp bubbles under the wall coating",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.319,
+      "correct": true
+    },
+    {
+      "id": 45,
+      "problem": "Paint the outside gate and balcony bars",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.33,
+      "correct": true
+    },
+    {
+      "id": 46,
+      "problem": "The ceiling has a stain and needs repainting",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.265,
+      "correct": true
+    },
+    {
+      "id": 47,
+      "problem": "I want a different colour painted in my child's room",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.259,
+      "correct": true
+    },
+    {
+      "id": 48,
+      "problem": "The outside paint is fading and peeling",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.343,
+      "correct": true
+    },
+    {
+      "id": 49,
+      "problem": "Apply wall putty and paint two bedrooms",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.409,
+      "correct": true
+    },
+    {
+      "id": 50,
+      "problem": "Sand and repaint the wooden window frames",
+      "expected_service": "painter",
+      "predicted_service": "painter",
+      "urgency": "low",
+      "confidence": 0.276,
+      "correct": true
+    }
+  ]
+}
